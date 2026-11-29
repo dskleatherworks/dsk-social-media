@@ -1,0 +1,31 @@
+name: Fetch source images
+on:
+  push:
+    branches: [media]
+    paths: ['sources/*.txt']
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download images
+        run: |
+          for f in sources/*.txt; do
+            set_name=$(basename "$f" .txt)
+            mkdir -p "sources/$set_name"
+            while read -r name url; do
+              [ -z "$name" ] && continue
+              ext="${url##*.}"
+              curl -fsSL -A "Mozilla/5.0" -o "sources/$set_name/$name.$ext" "$url" || echo "FAILED $name $url"
+            done < "$f"
+          done
+          ls -la sources/*/
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add sources
+          git commit -m "Fetched source images [skip ci]" || echo "nothing new"
+          git push
