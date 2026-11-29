@@ -1,0 +1,49 @@
+{
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lines": {
+  "v1_departments": [
+   "One plant. Five departments. Five different safety shoes.",
+   "In the foundry, choose a heat-resistant sole, rated to three hundred degrees for one minute.",
+   "On assembly lines, an oil and slip resistant P.U. sole, with a two hundred joule toe cap.",
+   "For electrical work, use shock-proof shoes. Anti-static is not the same thing.",
+   "In the warehouse, a lighter fibreglass toe cap, for all-day walking.",
+   "And for security teams, smart Oxford-style guard shoes.",
+   "One quote for your whole plant. Message D.S.K. Leather Works today."
+  ],
+  "v2_toecaps": [
+   "Steel or fibreglass toe cap? Both give the same two hundred joule protection.",
+   "Steel gives you a slimmer toe, at a lower cost.",
+   "But steel conducts electricity, heat and cold, and it sets off metal detectors.",
+   "Fibreglass is lighter for long shifts, and it passes metal detectors.",
+   "And it's non-conductive, so it's the choice for electrical work.",
+   "Not sure which one you need? Ask D.S.K. Leather Works."
+  ],
+  "v3_inside": [
+   "What's inside a premium safety boot? Every layer has a job.",
+   "The upper: one point eight to two millimetre crazy horse leather.",
+   "For comfort: a ten millimetre foam sock, and a breathable mesh lining.",
+   "The toe cap: two hundred joule fibreglass, made to I.S. fifteen two nine eight, part two.",
+   "The insole: anti-perforation, and anti-static.",
+   "And the sole: P.U. rubber, heat resistant to three hundred degrees for one minute.",
+   "Before you compare prices, ask your supplier for this breakdown."
+  ],
+  "v4_range": [
+   "This is the D.S.K. range. Twenty eight premium styles, from our own factory.",
+   "Boots, with high ankle protection for sites and plants.",
+   "Low-cut shoes, light and cool for long indoor shifts.",
+   "Hot work styles, with soles rated to three hundred degrees.",
+   "Pull-on boots, with no laces to snag.",
+   "Full sizes thirty six to forty eight. Orders from one hundred to ten thousand pairs, and more.",
+   "Get a quote from D.S.K. Leather Works today."
+  ],
+  "v5_plan2027": [
+   "Planning your twenty twenty seven P.P.E. budget? Here are three steps.",
+   "Step one. Map the hazards in each department.",
+   "Step two. Match safety shoes to each hazard.",
+   "And match gloves to each task.",
+   "Step three. Get one quote for your whole plant.",
+   "Send D.S.K. Leather Works your department list today."
+  ]
+ }
+}

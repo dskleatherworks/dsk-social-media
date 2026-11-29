@@ -1,0 +1,37 @@
+name: Generate voiceover
+on:
+  push:
+    branches: [media]
+    paths: ['voice/script.json']
+permissions:
+  contents: write
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: sudo apt-get update && sudo apt-get install -y espeak-ng
+      - run: pip install "kokoro>=0.9.4" soundfile
+      - name: Synthesize
+        run: |
+          python - <<'PY'
+          import json, soundfile as sf, numpy as np, os
+          from kokoro import KPipeline
+          cfg = json.load(open('voice/script.json'))
+          pipe = KPipeline(lang_code='a')
+          for reel, lines in cfg['lines'].items():
+              os.makedirs(f'voice/{reel}', exist_ok=True)
+              for i, text in enumerate(lines):
+                  chunks = [a for _, _, a in pipe(text, voice=cfg['voice'], speed=cfg['speed'])]
+                  sf.write(f'voice/{reel}/{i:02d}.wav', np.concatenate(chunks), 24000)
+                  print(reel, i, 'ok')
+          PY
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add voice
+          git commit -m "Voiceover audio [skip ci]" || echo none
+          git push
