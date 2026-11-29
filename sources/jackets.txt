@@ -1,0 +1,5 @@
+vasa_class1 https://static.wixstatic.com/media/fab284_a4de1477fcb34cb3b6b3ca01586bac18~mv2.jpg
+vasa_class2 https://static.wixstatic.com/media/fab284_5e6818412a1d4bc5acbbcd605d40b104~mv2.jpg
+vasa_class3 https://static.wixstatic.com/media/fab284_b72236d0545d409bb1a914f6dd3e81bd~mv2.jpg
+vasa_types https://static.wixstatic.com/media/fab284_6c43dabb75c141cf923c9f4920a1b546~mv2.jpg
+vasa_pravi11 https://static.wixstatic.com/media/fab284_b593daadc8a6472aa95aad7e74b40e9b~mv2.jpg
